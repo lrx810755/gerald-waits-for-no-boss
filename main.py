@@ -1,4 +1,7 @@
-"""Write the late-to-work excuse this entry is built around."""
+"""Write the late-to-work excuse this entry is built around.
+
+The excuse is 137 characters, inside the 140-character limit.
+"""
 
 import os
 from pathlib import Path
